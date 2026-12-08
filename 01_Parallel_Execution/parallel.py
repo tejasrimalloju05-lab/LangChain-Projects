@@ -13,7 +13,8 @@ load_dotenv()
 
 llm = ChatMistralAI(
     model="mistral-small-latest",
-    temperature=0
+    temperature=0,
+    mistral_api_key=api_key
 )
 parser = StrOutputParser()
 technical_prompt = ChatPromptTemplate.from_template(
