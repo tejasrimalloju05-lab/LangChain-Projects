@@ -5,11 +5,13 @@ from langchain_mistralai import ChatMistralAI
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.runnables import RunnableParallel
 from langchain_core.output_parsers import StrOutputParser
+
 load_dotenv()
 
 api_key = os.getenv("API_KEY")
 
-load_dotenv()
+if not api_key:
+    raise ValueError("API_KEY not found. Please add it to your .env file.")
 
 llm = ChatMistralAI(
     model="mistral-small-latest",
