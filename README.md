@@ -61,7 +61,7 @@ venv\Scripts\activate
 Install Dependencies
 
 ```bash
-pip install langchain-core langchain-mistralai python-dotenv
+pip install -r requirements.txt
 ```
 
 Configure API Key
@@ -91,6 +91,7 @@ LangChain-Projects/
 |   |-- parallel.py
 |
 |-- README.md
+|-- requirements.txt
 |-- .gitignore
 ```
 
